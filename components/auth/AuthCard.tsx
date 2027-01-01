@@ -763,7 +763,7 @@ export default function AuthCard({
             <div className="pt-3 mt-1 border-t border-brand-chocolate/10">
               <div className="p-3 rounded-2xl bg-brand-cream/65 border border-brand-chocolate/12 text-center space-y-1.5">
                 <p className="text-xs font-semibold text-brand-chocolate/80">
-                  New to Chef&apos;s Cake World? Create an account to place cake orders and save your delivery address.
+                  New to Chef&apos;s Cake World? Create an account to place cake orders.
                 </p>
                 {embedded ? (
                   <button
